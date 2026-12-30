@@ -1,4 +1,4 @@
-# Server-Client-Secure-Chat
+# Server-Client-Chat
 Conversation between a Server and Client using Sockets in Python
 
 
